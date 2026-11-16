@@ -5,6 +5,16 @@ The purpose of this bot is to build token selection module, price calculation mo
 🧩 About
 - This project provide several arbitrage modules and core smart contract for trying 2-hop, 3-hop, 4-hop swaps.
 ---
+## Recommended Hosting: AgentVPS
+
+Running a trading bot 24/7 needs a server that stays online. **[AgentVPS](https://agentvps.io)** provides VPS hosting for bots and automated trading setups, so your bot keeps running while your own computer is off.
+
+- Always-on servers for bots and scripts
+- Stable connections for faster, more reliable trading
+- Set up and manage your bot from anywhere
+
+**[Get started with AgentVPS](https://agentvps.io)**
+
 tip
 - (🌟🌟🌟click and signup! so your polymarket account will be boosted instantly)<a href="https://polymarket.com/?r=cryptoking1106">
 <img width="277" height="45" alt="image" src="https://github.com/user-attachments/assets/06fc93ff-82b6-4199-b285-e11117fa0dea" />
